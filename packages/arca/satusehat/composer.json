@@ -1,0 +1,15 @@
+{
+  "name": "arca/satusehat",
+  "autoload": {
+    "psr-4": {
+      "Arca\\Satusehat\\": "src/"
+  }
+},
+"extra": {
+    "laravel": {
+      "providers": [
+        "Arca\\Satusehat\\SatusehatServiceProvider"
+    ]
+  }
+}
+}
